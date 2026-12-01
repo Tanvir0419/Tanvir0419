@@ -19,4 +19,4 @@ Uncomment this section once you have 2–3 solid repositories to highlight.
 -->
 
 ### Connect
-[LinkedIn](https://www.linkedin.com/in/tanvirhossain0419/) · [Codeforces](https://codeforces.com/profile/MdTanvirHossain) · [LeetCode](https://leetcode.com/u/Tanvir0419/) · [Email](mailto:m.tanvir.cs@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/mtanvir-cs/) · [Codeforces](https://codeforces.com/profile/MdTanvirHossain) · [LeetCode](https://leetcode.com/u/Tanvir0419/) · [Email](mailto:m.tanvir.cs@gmail.com)
